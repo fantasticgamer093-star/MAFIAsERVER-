@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAFIA Server</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;800&family=Cinzel:wght@600;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#000;
+    font-family:'Montserrat',sans-serif;
+    color:white;
+}
+
+/* Background Glow */
+
+.bg-light{
+    position:fixed;
+    width:900px;
+    height:900px;
+    background:radial-gradient(circle, rgba(255,0,0,0.35), transparent 70%);
+    filter:blur(150px);
+    animation:move 12s infinite alternate ease-in-out;
+    z-index:-1;
+}
+
+@keyframes move{
+    0%{transform:translate(-250px,-250px);}
+    100%{transform:translate(250px,250px);}
+}
+
+/* HOME SECTION */
+
+.home{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding:80px 20px 40px;
+}
+
+.home h1{
+    font-family:'Cinzel',serif;
+    font-size:70px;
+    letter-spacing:8px;
+    font-weight:800;
+    background:linear-gradient(45deg,#ff0000,#ff4d4d);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.home h2{
+    font-size:26px;
+    margin-top:15px;
+    color:#ccc;
+    letter-spacing:3px;
+}
+
+.home p{
+    margin-top:25px;
+    max-width:600px;
+    font-size:18px;
+    color:#aaa;
+    line-height:1.6;
+}
+
+/* OWNERS SECTION */
+
+.owners{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.owners h3{
+    font-family:'Cinzel',serif;
+    font-size:40px;
+    margin-bottom:60px;
+    color:#ff2a2a;
+    letter-spacing:5px;
+}
+
+.owner-container{
+    display:flex;
+    justify-content:center;
+    gap:100px;
+    flex-wrap:wrap;
+}
+
+.owner-card{
+    text-align:center;
+    transition:0.4s;
+}
+
+.owner-card:hover{
+    transform:translateY(-10px);
+}
+
+.owner-pfp{
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    border:3px solid #ff0000;
+    box-shadow:0 0 25px rgba(255,0,0,0.6);
+    margin-bottom:20px;
+    background-size:cover;
+    background-position:center;
+}
+
+/* 🔥 PASTE IMAGE LINKS HERE */
+
+.owner1{
+    background-image:url("https://cdn.discordapp.com/attachments/1469647188719042681/1469647904338870413/Lord_Krishna.jpg?ex=69a56cc5&is=69a41b45&hm=c6b6f13ca6b26737fafd30e7e921039715cd0764ec49f9e6b39551240221e913&");
+}
+
+.owner2{
+    background-image:url("https://cdn.discordapp.com/attachments/1469647188719042681/1477722912894226626/IMG_20251126_110243_283.webp?ex=69a5cc35&is=69a47ab5&hm=e69502976e808200f5d74983ff3d06a7bb657ddad396a55abf4756083224b17e&");
+}
+
+.owner-name{
+    font-size:22px;
+    letter-spacing:2px;
+}
+
+.owner-role{
+    font-size:14px;
+    color:#ff4d4d;
+    margin-top:5px;
+    letter-spacing:2px;
+}
+
+/* DISCOVER BUTTON */
+
+.bottom-btn{
+    padding:80px 0;
+    text-align:center;
+}
+
+.btn{
+    padding:16px 70px;
+    border:none;
+    border-radius:50px;
+    font-size:16px;
+    letter-spacing:2px;
+    cursor:pointer;
+    background:linear-gradient(45deg,#ff0000,#990000);
+    color:white;
+    transition:0.4s;
+    box-shadow:0 0 25px rgba(255,0,0,0.6);
+}
+
+.btn:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 45px rgba(255,0,0,1);
+}
+
+@media(max-width:768px){
+    .home h1{
+        font-size:40px;
+        letter-spacing:4px;
+    }
+    .owner-container{
+        gap:50px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="bg-light"></div>
+
+<section class="home">
+    <h1>MAFIA</h1>
+    <h2>INDIAN SOCIAL CHILLING SERVER</h2>
+    <p>
+        Enter the world of power, loyalty and domination. 
+        Join the ultimate Mafia experience where strategy meets respect.
+    </p>
+</section>
+
+<section class="owners">
+    <h3>THE LEADERS</h3>
+
+    <div class="owner-container">
+
+        <div class="owner-card">
+            <div class="owner-pfp owner1"></div>
+            <div class="owner-name">FANTASTICOG 👑</div>
+            <div class="owner-role">OWNER</div>
+        </div>
+
+        <div class="owner-card">
+            <div class="owner-pfp owner2"></div>
+            <div class="owner-name">HYPER4BRO 👑</div>
+            <div class="owner-role">DIRECTOR</div>
+        </div>
+
+    </div>
+</section>
+
+<section class="bottom-btn">
+    <a href="about.html">
+    <button class="btn">ABOUT</button>
+</a>
+</section>
+
+</body>
+</html>
